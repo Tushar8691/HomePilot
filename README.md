@@ -2,6 +2,8 @@
 
 A comprehensive smart home automation system that allows AI assistants to control and monitor smart home devices through natural language using the Model Context Protocol (MCP).
 
+![alt text](image.png)
+
 ## 🏗️ Architecture
 
 ```
@@ -220,17 +222,6 @@ npx @modelcontextprotocol/inspector python app/mcp_server_stdio.py
 
 Open browser to: `http://localhost:6274`
 
-## 📋 All Available Commands
-
-| Command | Purpose | URL |
-|---------|---------|-----|
-| `start.bat` | Menu-driven launcher | - |
-| `python app/main.py` | Start API server | http://localhost:8000 |
-| `cd frontend && npm run dev` | Start frontend | http://localhost:5173 |
-| `python app/mcp_server_stdio.py` | Start MCP server | stdio only |
-| `npx @modelcontextprotocol/inspector python app/mcp_server_stdio.py` | Test with inspector | http://localhost:6274 |
-| `python app/stdio_config.py` | Get Claude config | - |
-
 ## 🔄 Real-time Updates Flow
 
 1. AI assistant calls MCP tool (e.g., `control_device`)
@@ -267,7 +258,6 @@ Open browser to: `http://localhost:6274`
 
 ### Port Already in Use
 ```bash
-# Windows PowerShell - Kill process on port
 Get-NetTCPConnection -LocalPort 8000 | 
   Select-Object -ExpandProperty OwningProcess | 
   ForEach-Object { Stop-Process -Id $_ -Force }
@@ -285,20 +275,4 @@ Get-NetTCPConnection -LocalPort 8000 |
 2. Include database operations
 3. Document in docstring for AI assistant context
 
-For detailed development information, see [DEVELOPMENT.md](DEVELOPMENT.md)
-
-## 📚 Resources
-
-- [Model Context Protocol Documentation](https://modelcontextprotocol.io)
-- [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk)
-- [FastAPI Documentation](https://fastapi.tiangolo.com)
-- [React Documentation](https://react.dev)
-
-## 📝 License
-
-MIT License - See LICENSE file for details
-
-## 🤝 Contributing
-
-Contributions welcome! Please open an issue or submit a pull request.
 

@@ -117,7 +117,7 @@ function App() {
     <div className="App">
       <header>
         <div className="header-content">
-          <h1>🏠 Smart Home Dashboard</h1>
+          <h1>🏠 HomePilot</h1>
           <div className="header-info">
             <div className="connection-status">
               <span className={`status-dot ${isConnected ? 'connected' : 'disconnected'}`}></span>
