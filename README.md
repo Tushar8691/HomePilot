@@ -1,4 +1,4 @@
-# Home Automation MCP Server
+# HomePilot
 
 A comprehensive smart home automation system that allows AI assistants to control and monitor smart home devices through natural language using the Model Context Protocol (MCP).
 
